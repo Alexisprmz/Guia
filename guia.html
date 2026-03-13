@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Estudio: Estrategia de Negocios</title>
+    <!-- Tailwind CSS para el diseño -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Alpine.js para la interactividad de los menús -->
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        [x-cloak] { display: none !important; }
+        .animate-fade-in { animation: fadeIn 0.3s ease-in-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <div class="min-h-screen p-4 md:p-8" x-data="{ 
+        expanded: { identidad: true, portafolio: true, modelos: true, generaciones: false } 
+    }">
+        
+        <!-- Header -->
+        <header class="max-w-5xl mx-auto mb-10 text-center">
+            <h1 class="text-4xl font-extrabold text-slate-900 mb-2">Guía de Estudio: Estrategia de Negocios</h1>
+            <p class="text-slate-500 italic">Mapa Conceptual Interactivo</p>
+            <div class="h-1 w-32 bg-blue-600 mx-auto mt-4 rounded-full"></div>
+        </header>
+
+        <div class="max-w-5xl mx-auto space-y-8">
+            
+            <!-- 1. IDENTIDAD ORGANIZACIONAL -->
+            <div class="bg-white rounded-xl shadow-lg border border-slate-200 overflow-hidden">
+                <div @click="expanded.identidad = !expanded.identidad" 
+                     class="flex items-center p-4 cursor-pointer bg-indigo-600 text-white font-bold text-lg shadow-md transition-all hover:bg-indigo-700">
+                    <i data-lucide="target" class="mr-3"></i>
+                    <span class="flex-1 uppercase tracking-wider">1. Identidad Organizacional</span>
+                    <i data-lucide="chevron-down" x-show="expanded.identidad"></i>
+                    <i data-lucide="chevron-right" x-show="!expanded.identidad"></i>
+                </div>
+                <div x-show="expanded.identidad" x-cloak class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6 animate-fade-in">
+                    <div class="bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-500">
+                        <h3 class="font-bold text-indigo-800 mb-2 flex items-center"><i data-lucide="rocket" class="mr-2 w-5"></i> MISIÓN</h3>
+                        <p class="text-sm mb-2 font-medium italic">"Razón de ser"</p>
+                        <ul class="text-sm space-y-1 list-disc ml-4 text-slate-700">
+                            <li>Inicia con <strong>verbo infinitivo</strong></li>
+                            <li>Trascendente y duradera</li>
+                            <li>Inspiradora y sencilla</li>
+                        </ul>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                        <h3 class="font-bold text-blue-800 mb-2 flex items-center"><i data-lucide="eye" class="mr-2 w-5"></i> VISIÓN</h3>
+                        <p class="text-sm mb-2 font-medium italic">"Sueño en acción"</p>
+                        <ul class="text-sm space-y-1 list-disc ml-4 text-slate-700">
+                            <li>Formulada por líderes</li>
+                            <li>Positiva y alentadora</li>
+                            <li>Orienta hacia el futuro</li>
+                        </ul>
+                    </div>
+                    <div class="bg-emerald-50 p-4 rounded-lg border-l-4 border-emerald-500">
+                        <h3 class="font-bold text-emerald-800 mb-2 flex items-center"><i data-lucide="zap" class="mr-2 w-5"></i> OBJ. ESTRATÉGICOS</h3>
+                        <p class="text-sm mb-2 font-medium italic">"Vital para supervivencia"</p>
+                        <ul class="text-sm space-y-1 list-disc ml-4 text-slate-700">
+                            <li>Mediano y largo plazo</li>
+                            <li>Influye en escenario social</li>
+                            <li>Verbos: Promover, diseñar, lograr</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. PORTAFOLIO (BCG) -->
+            <div class="bg-white rounded-xl shadow-lg border border-slate-200 overflow-hidden">
+                <div @click="expanded.portafolio = !expanded.portafolio" 
+                     class="flex items-center p-4 cursor-pointer bg-amber-500 text-white font-bold text-lg shadow-md transition-all hover:bg-amber-600">
+                    <i data-lucide="briefcase" class="mr-3"></i>
+                    <span class="flex-1 uppercase tracking-wider">2. Matriz de Portafolio (BCG)</span>
+                    <i data-lucide="chevron-down" x-show="expanded.portafolio"></i>
+                    <i data-lucide="chevron-right" x-show="!expanded.portafolio"></i>
+                </div>
+                <div x-show="expanded.portafolio" x-cloak class="p-6 animate-fade-in">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+                        <div class="p-4 border rounded-xl border-yellow-200 bg-yellow-50">
+                            <div class="flex justify-between items-center mb-2 text-yellow-700 font-bold">ESTRELLA <i data-lucide="star"></i></div>
+                            <p class="text-xs font-bold text-yellow-600 mb-1 uppercase">Alto Fuerte</p>
+                            <p class="text-slate-600 leading-tight">Alta participación y crecimiento. Mayor cantidad de ingresos.</p>
+                        </div>
+                        <div class="p-4 border rounded-xl border-blue-200 bg-blue-50">
+                            <div class="flex justify-between items-center mb-2 text-blue-700 font-bold">VACA <span class="text-lg">🐄</span></div>
+                            <p class="text-xs font-bold text-blue-600 mb-1 uppercase">Bajo Fuerte</p>
+                            <p class="text-slate-600 leading-tight">Trayectoria y estabilidad. Generan flujo constante de efectivo.</p>
+                        </div>
+                        <div class="p-4 border rounded-xl border-purple-200 bg-purple-50">
+                            <div class="flex justify-between items-center mb-2 text-purple-700 font-bold">INCÓGNITA <i data-lucide="alert-circle"></i></div>
+                            <p class="text-xs font-bold text-purple-600 mb-1 uppercase">Alto Débil</p>
+                            <p class="text-slate-600 leading-tight">Baja participación. Comportamiento impredecible y análisis minucioso.</p>
+                        </div>
+                        <div class="p-4 border rounded-xl border-red-200 bg-red-50">
+                            <div class="flex justify-between items-center mb-2 text-red-700 font-bold">PERRO <i data-lucide="trash-2"></i></div>
+                            <p class="text-xs font-bold text-red-600 mb-1 uppercase">Bajo Débil</p>
+                            <p class="text-slate-600 leading-tight">No competitivos ni rentables. Se deben eliminar lo antes posible.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. MODELOS DE NEGOCIO -->
+            <div class="bg-white rounded-xl shadow-lg border border-slate-200 overflow-hidden">
+                <div @click="expanded.modelos = !expanded.modelos" 
+                     class="flex items-center p-4 cursor-pointer bg-cyan-600 text-white font-bold text-lg shadow-md transition-all hover:bg-cyan-700">
+                    <i data-lucide="trending-up" class="mr-3"></i>
+                    <span class="flex-1 uppercase tracking-wider">3. Modelos de Negocio</span>
+                    <i data-lucide="chevron-down" x-show="expanded.modelos"></i>
+                    <i data-lucide="chevron-right" x-show="!expanded.modelos"></i>
+                </div>
+                <div x-show="expanded.modelos" x-cloak class="p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 animate-fade-in">
+                    <div class="p-4 border rounded-lg bg-slate-50 border-slate-200 hover:border-cyan-300 transition-all">
+                        <h4 class="font-bold text-slate-800 mb-1 flex items-center"><i data-lucide="info" class="w-4 mr-2 text-cyan-600"></i> Cebo y Anzuelo</h4>
+                        <p class="text-xs text-slate-600">Ofrecer un producto básico a bajo precio para cobrar por consumibles necesarios.</p>
+                    </div>
+                    <div class="p-4 border rounded-lg bg-slate-50 border-slate-200 hover:border-cyan-300 transition-all">
+                        <h4 class="font-bold text-slate-800 mb-1 flex items-center"><i data-lucide="info" class="w-4 mr-2 text-cyan-600"></i> Cola Larga</h4>
+                        <p class="text-xs text-slate-600">Vender pequeñas cantidades de una gran variedad de productos nicho.</p>
+                    </div>
+                    <div class="p-4 border rounded-lg bg-slate-50 border-slate-200 hover:border-cyan-300 transition-all">
+                        <h4 class="font-bold text-slate-800 mb-1 flex items-center"><i data-lucide="info" class="w-4 mr-2 text-cyan-600"></i> Disruptivo</h4>
+                        <p class="text-xs text-slate-600">Modelos que rompen lo establecido con soluciones más simples o baratas.</p>
+                    </div>
+                    <div class="p-4 border rounded-lg bg-slate-50 border-slate-200 hover:border-cyan-300 transition-all">
+                        <h4 class="font-bold text-slate-800 mb-1 flex items-center"><i data-lucide="info" class="w-4 mr-2 text-cyan-600"></i> Suscripción</h4>
+                        <p class="text-xs text-slate-600">Cuota periódica para acceder a un producto de manera continua.</p>
+                    </div>
+                    <div class="p-4 border rounded-lg bg-slate-50 border-slate-200 hover:border-cyan-300 transition-all">
+                        <h4 class="font-bold text-slate-800 mb-1 flex items-center"><i data-lucide="info" class="w-4 mr-2 text-cyan-600"></i> Afiliación</h4>
+                        <p class="text-xs text-slate-600">Comisión por promocionar y vender productos de terceros.</p>
+                    </div>
+                    <div class="p-4 border rounded-lg bg-slate-50 border-slate-200 hover:border-cyan-300 transition-all">
+                        <h4 class="font-bold text-slate-800 mb-1 flex items-center"><i data-lucide="info" class="w-4 mr-2 text-cyan-600"></i> Franquicia</h4>
+                        <p class="text-xs text-slate-600">Licencia de marca y procesos a cambio de inversión y regalías.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. GENERACIONES -->
+            <div class="bg-white rounded-xl shadow-lg border border-slate-200 overflow-hidden">
+                <div @click="expanded.generaciones = !expanded.generaciones" 
+                     class="flex items-center p-4 cursor-pointer bg-rose-500 text-white font-bold text-lg shadow-md transition-all hover:bg-rose-600">
+                    <i data-lucide="users" class="mr-3"></i>
+                    <span class="flex-1 uppercase tracking-wider">4. Análisis Generacional</span>
+                    <i data-lucide="chevron-down" x-show="expanded.generaciones"></i>
+                    <i data-lucide="chevron-right" x-show="!expanded.generaciones"></i>
+                </div>
+                <div x-show="expanded.generaciones" x-cloak class="p-6 space-y-4 animate-fade-in">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 border-l-4 border-rose-400 bg-rose-50">
+                            <h4 class="font-bold text-rose-800 flex items-center"><i data-lucide="calendar" class="w-4 mr-2"></i> Baby Boomers (46-64)</h4>
+                            <p class="text-xs text-slate-600 mt-1">Valoran autenticidad. Foco en salud y autocuidado. 85% escucha radio semanalmente.</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-orange-400 bg-orange-50">
+                            <h4 class="font-bold text-orange-800 flex items-center"><i data-lucide="smartphone" class="w-4 mr-2"></i> Gen X (65-79)</h4>
+                            <p class="text-xs text-slate-600 mt-1">Independientes. Tecnología útil (wearables). Aprecian mentoría y retroalimentación.</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-emerald-400 bg-emerald-50">
+                            <h4 class="font-bold text-emerald-800 flex items-center"><i data-lucide="users" class="w-4 mr-2"></i> Millennials (80-00)</h4>
+                            <p class="text-xs text-slate-600 mt-1">Nativos digitales. Buscan causas sociales. 85% prefieren productos personalizables.</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-violet-400 bg-violet-50">
+                            <h4 class="font-bold text-violet-800 flex items-center"><i data-lucide="zap" class="w-4 mr-2"></i> Centennials (01-10)</h4>
+                            <p class="text-xs text-slate-600 mt-1">Alta conciencia ambiental. Formatos visuales (TikTok, Stories). Confían en peer reviews.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="max-w-5xl mx-auto mt-12 text-center text-slate-400 text-sm">
+            <p>Guía de estudio • Estrategia Empresarial • Matriz BCG y Segmentación</p>
+        </footer>
+    </div>
+
+    <script>
+        // Inicializar iconos
+        lucide.createIcons();
+    </script>
+</body>
+</html>
